@@ -64,25 +64,37 @@
     border-bottom: 1px solid #e8e8e8;
   }
   .hero {
-    min-height: 90vh;
-    min-height: 90svh;
+    height: auto;
+    min-height: max(39rem, calc(100svh - var(--header-height)));
   }
   .hero-inner {
-    height: 100%;
-    --mobile-phone-size: min(100%, 250px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    min-height: inherit;
+    padding-bottom: 4.25rem;
+    --mobile-phone-size: min(62vw, 230px);
+  }
+  .hero-name {
+    padding-top: 1rem;
+    font-size: 0.72rem;
   }
   .hero-title {
-    top: 24px;
-    font-size: 3.5rem;
+    top: 44px;
+    font-size: clamp(2.5rem, 11vw, 3.5rem);
   }
   .hero-subtitle {
-    top: 108px;
+    top: 102px;
     font-size: 0.85rem;
   }
   .hero-photo {
-    top: 116px;
-    transform: translateX(-50%);
+    position: relative;
+    top: auto;
     bottom: auto;
+    left: auto;
+    transform: none;
+    margin-top: 6.25rem;
     width: var(--mobile-phone-size);
     aspect-ratio: 1;
     overflow: hidden;
@@ -98,10 +110,9 @@
     border: 0;
   }
   .hero-actions {
-    right: 0;
-    top: auto;
-    bottom: 4.45rem;
-    left: 0;
+    position: static;
+    width: 100%;
+    margin-top: 1.5rem;
     flex-direction: column;
     align-items: center;
   }
@@ -109,8 +120,8 @@
     width: min(100%, 340px);
   }
   .scroll-note {
-    right: 0;
-    bottom: 0.8rem;
+    right: 1rem;
+    bottom: 0.45rem;
   }
   .section-heading-row {
     display: block;
@@ -162,6 +173,16 @@
   }
 }
 
+@media (max-width: 480px) {
+  .contact-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .site-footer {
+    flex-wrap: wrap;
+  }
+}
+
 @media (max-width: 420px) {
   .hero-actions {
     align-items: stretch;
@@ -193,13 +214,15 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+  .button,
+  .project-card,
+  .cert-card {
+    transition-property: background-color, color, border-color;
+  }
+  .button:hover,
+  .project-card:hover,
+  .cert-card:hover {
+    transform: none;
   }
   .js-ready .reveal {
     opacity: 1;

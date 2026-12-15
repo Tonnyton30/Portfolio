@@ -3,11 +3,22 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width">
-  <meta name="theme-color" content="#fff">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000">
   <meta name="description"
     content="Antonio Toledo — Computer Science student exploring frontend development and software engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Antonio Toledo — Portfolio">
+  <meta property="og:description"
+    content="Computer Science student exploring frontend development, software engineering, and AI.">
+  <meta property="og:image" content="assets/images/profile/antonio.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Antonio Toledo — Portfolio">
+  <meta name="twitter:description"
+    content="Computer Science student exploring frontend development, software engineering, and AI.">
   <title>Antonio Toledo — Portfolio</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='Arial,sans-serif' font-size='28' font-weight='700'%3EAT.%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
@@ -17,8 +28,9 @@
 </head>
 
 <body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
   <header class="site-header">
-    <nav class="nav-item" aria-label="Primary navigation">
+    <nav class="nav-item" aria-label="Primary">
       <a class="logo" href="#hero" aria-label="Antonio Toledo, home">AT<span>.</span></a>
       <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
         aria-controls="primary-navigation">
@@ -38,9 +50,10 @@
     </nav>
   </header>
 
-  <main>
-    <section class="hero" id="hero" aria-labelledby="hero-title">
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="hero" aria-labelledby="hero-title" tabindex="-1">
       <div class="hero-inner">
+        <p class="hero-name">Antonio Toledo</p>
         <h1 class="hero-title" id="hero-title">
           <span class="visually-hidden">Frontend Developer</span>
           <span class="hero-marquee hero-marquee--title" aria-hidden="true">
@@ -80,18 +93,20 @@
           </span>
         </p>
         <div class="hero-photo" aria-hidden="true">
-          <img src="assets/images/profile/antonio.png" alt="" width="480" height="640">
+          <img src="assets/images/profile/antonio.png" alt="" width="480" height="640" fetchpriority="high"
+            decoding="async">
         </div>
         <div class="hero-actions">
           <a class="button button--light" href="#skills">Explore my skills <span aria-hidden="true">↘</span></a>
           <a class="button button--outline" href="https://github.com/Tonnyton30" target="_blank"
             rel="noopener noreferrer">View GitHub profile <span aria-hidden="true">↗</span></a>
         </div>
+        <button class="hero-motion-toggle" type="button" aria-label="Pause background text animation">Pause motion</button>
         <a class="scroll-note" href="#about">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
-    <section class="content-section about-section" id="about" aria-labelledby="about-title">
+    <section class="content-section about-section" id="about" aria-labelledby="about-title" tabindex="-1">
 
       <div class="section-inner">
         <h2 class="reveal" id="about-title">Hey, I'm Antonio!</h2>
@@ -108,10 +123,10 @@
       </div>
     </section>
 
-    <section class="content-section skills-section" id="skills" aria-labelledby="skills-title">
+    <section class="content-section skills-section" id="skills" aria-labelledby="skills-title" tabindex="-1">
       <div class="section-inner">
         <div class="section-heading-row reveal">
-          <h2 id="skills-title">What I'm learning.</h2>
+          <h2 id="skills-title">Tech stack.</h2>
           <p>Tools and workflows I use as I build.</p>
         </div>
         <div class="skills-scroll-panel" role="region" aria-label="Skill categories" tabindex="0">
@@ -177,7 +192,7 @@
       </div>
     </section>
 
-    <section class="content-section" id="projects" aria-labelledby="projects-title">
+    <section class="content-section" id="projects" aria-labelledby="projects-title" tabindex="-1">
       <div class="section-inner">
         <div class="section-heading-row reveal"><h2 id="projects-title">Projects.</h2><p>Projects from my learning journey.</p></div>
         <div class="card-grid">
@@ -203,7 +218,7 @@
       </div>
     </section>
 
-    <section class="content-section section--alt" id="experience" aria-labelledby="experience-title">
+    <section class="content-section section--alt" id="experience" aria-labelledby="experience-title" tabindex="-1">
       <div class="section-inner">
         <h2 class="reveal" id="experience-title">Experience.</h2>
         <ol class="experience-list">
@@ -219,7 +234,7 @@
       </div>
     </section>
 
-    <section class="content-section" id="certificates" aria-labelledby="certificates-title">
+    <section class="content-section" id="certificates" aria-labelledby="certificates-title" tabindex="-1">
       <div class="section-inner">
         <h2 class="reveal" id="certificates-title">Certificates.</h2>
         <div class="card-grid card-grid--two">
@@ -243,17 +258,26 @@
       </div>
     </section>
 
-    <section class="content-section contact-section section--alt" id="contact" aria-labelledby="contact-title">
+    <section class="content-section contact-section section--alt" id="contact" aria-labelledby="contact-title" tabindex="-1">
       <div class="section-inner">
         <h2 class="reveal" id="contact-title">Let's Connect.</h2>
         <p class="contact-copy reveal reveal--step-1">Have a question, project idea, or opportunity? Feel free to send
           me an email. I'd be happy to hear from you.</p>
-        <a class="button button--light email-button reveal reveal--step-2"
-          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=antoniotoledo113007%40gmail.com"
-          target="_blank" rel="noopener noreferrer" aria-label="Send Antonio an email">Send Me an Email <span
-            aria-hidden="true">↗</span></a>
+        <div class="contact-actions reveal reveal--step-2">
+          <a class="button button--light email-button" href="mailto:antoniotoledo113007@gmail.com">Send Me an Email
+            <span aria-hidden="true">↗</span></a>
+          <button class="button button--outline copy-email-button" type="button"
+            data-email="antoniotoledo113007@gmail.com">Copy Email</button>
+          <a class="button button--outline" href="https://github.com/Tonnyton30" target="_blank"
+            rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="copy-status visually-hidden" role="status" aria-live="polite"></p>
       </div>
-      <footer class="site-footer"><span>ANTONIO TOLEDO</span><span>© 2026</span></footer>
+      <footer class="site-footer">
+        <span>ANTONIO TOLEDO</span>
+        <a class="footer-top" href="#hero">Back to top <span aria-hidden="true">↑</span></a>
+        <span>© 2026</span>
+      </footer>
     </section>
   </main>
   <script src="assets/js/script.js" defer></script>
